@@ -2,28 +2,28 @@
 class ClaudePluginCachePrune < Formula
   desc "Prune old plugin versions from Claude Code's plugin cache"
   homepage "https://prune.j2team.org"
-  version "0.1.3"
+  version "0.1.4"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.3/claude-plugin-cache-prune-darwin-arm64"
-      sha256 "772e9699f29454459d9b4e5feac0719457e6476e08eb03db8ccdd1401145cb6b"
+      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.4/claude-plugin-cache-prune-darwin-arm64"
+      sha256 "4b4685ae76592fd880a06fa645dc3db9c2170cf3debf2392fc78e0beffe640fc"
     end
     on_intel do
-      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.3/claude-plugin-cache-prune-darwin-amd64"
-      sha256 "38f24f2a247b967aea69b45e8d5c80d04b1256fe2b83952b64ac12b1fd8f3ceb"
+      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.4/claude-plugin-cache-prune-darwin-amd64"
+      sha256 "0232c3f4dee6ed0770efb2ee6a12cf3de87a486017748e289e5c47632d29dc83"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.3/claude-plugin-cache-prune-linux-arm64"
-      sha256 "f9785d735e59d470130135da7f7e94b1953d7ff7ef33688f1605afeecbba1322"
+      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.4/claude-plugin-cache-prune-linux-arm64"
+      sha256 "2a3e110c05518f47b02f6ee1a0709697da59f478c85ba1f52f0ee90f52ad8d9e"
     end
     on_intel do
-      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.3/claude-plugin-cache-prune-linux-amd64"
-      sha256 "d391665d6777cd1c8cb548d487e006ac9062bfb3b4c556420f488a6039a7b78e"
+      url "https://github.com/J2TEAM/claude-plugin-cache-prune/releases/download/v0.1.4/claude-plugin-cache-prune-linux-amd64"
+      sha256 "83fa1fc0b633d1b2de8da7e64107664fe03885ee90b81ab212800e25bbc36834"
     end
   end
 
